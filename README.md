@@ -11,17 +11,18 @@ değişkenleri ve yarıçaplar). Tek fark vurgu rengi: MSG One moru `#6A3DF5`.
 ekleyin ve `--c` değişkenine ürünün rengini verin. Kaydırma, nokta göstergeleri ve
 erişilebilirlik etiketleri kendiliğinden çalışır — JavaScript'e dokunmak gerekmez.
 
-## Ürün renkleri
+## Ürünler (sıra kurucunun, 17 Ara 2026)
 
-| Ürün | Renk | Alan adı |
-|---|---|---|
-| Deneme | `#1E7BF2` | msgdeneme.com — **yayında** |
-| Okul | `#1FC77E` | msgokul.com |
-| Kurs | `#F26A2E` | msgkurs.com |
-| PDR | `#E8318A` | msgpdr.com |
-| Evrak | `#12C4D6` | msgevrak.net |
-| Sanat | `#F7A81B` | msgsanat.com |
-| Spor | `#E8232A` | msgspor.com — **sitesi yayında** (msg-one/msgspor-web; msgspor.net yönlendirme) |
+Logo: kitap işareti (MSG Deneme logosundan), ürün başına gradyan; `<symbol id="isaret">` + `--isaret:url(#g-<ürün>)`.
+
+| Sıra | Ürün | Renk (orta) | Alan adı |
+|---|---|---|---|
+| 1 | Deneme | `#0070F3` | msgdeneme.com — yayında |
+| 2 | Kurs | `#F26A2E` | msgkurs.com — çok yakında (DNS henüz Hetzner'e bağlı değil) |
+| 3 | Spor | `#19A64D` | msgspor.com — yayında |
+| 4 | PDR | `#E8318A` | msgpdr.net — yayında |
+
+Okul, Evrak ve Sanat sayfadan kaldırıldı.
 
 ## Yayın
 

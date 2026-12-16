@@ -4,7 +4,9 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
 <title>MSG One</title>
-<meta name="description" content="MSG One Yazılım — eğitim kurumları için deneme sınavı, okul, kurs, rehberlik, evrak, sanat ve spor yazılımları." />
+<link rel="icon" href="/isaret.svg" type="image/svg+xml" />
+<link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+<meta name="description" content="MSG One Yazılım — eğitim kurumları için deneme sınavı, kurs, spor ve rehberlik yazılımları." />
 <!-- Durum çubuğunun rengi. Tarayıcı, media'sı eşleşen İLK theme-color
      etiketini kullanır; media'sız bir etiket hep eşleştiği için kendinden
      sonrakileri öldürür. Bu yüzden burada yalnız medya sorgulu ikisi durur —
@@ -98,7 +100,7 @@ a{color:inherit}
   display:inline-flex; align-items:center; gap:.16em;
   font-weight:700; letter-spacing:.14em; text-decoration:none; line-height:1;
 }
-.chevrons{width:24px; height:17px; flex:none}
+.chevrons{width:26px; height:26px; flex:none}
 .word{display:flex; flex-direction:column; font-size:12px}
 .line-2{color:var(--accent)}
 .theme-toggle{
@@ -144,7 +146,9 @@ h2{margin:0 0 10px; font-size:clamp(26px,3.6vw,38px); letter-spacing:-.02em; lin
 .section-sub{margin:0 0 34px; color:var(--text-2); max-width:620px}
 
 /* ---- ürün kartları ---- */
-.grid{display:grid; grid-template-columns:repeat(auto-fill,minmax(290px,1fr)); gap:16px}
+.grid{display:grid; grid-template-columns:repeat(4,1fr); gap:16px}
+@media (max-width:1000px){.grid{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:560px){.grid{grid-template-columns:1fr}}
 .card{
   position:relative; display:flex; flex-direction:column; gap:10px;
   padding:24px; border:1px solid var(--border); border-radius:var(--radius);
@@ -152,7 +156,7 @@ h2{margin:0 0 10px; font-size:clamp(26px,3.6vw,38px); letter-spacing:-.02em; lin
   transition:transform .18s ease, border-color .18s ease, box-shadow .18s ease;
 }
 a.card:hover{transform:translateY(-3px); border-color:var(--c); box-shadow:0 10px 30px rgba(0,0,0,.08)}
-.card .ico{width:30px; height:21px}
+.card .ico{width:34px; height:34px}
 .card h3{margin:0; font-size:19px; letter-spacing:-.01em}
 .card p{margin:0; color:var(--text-2); font-size:15px}
 .card .foot{margin-top:6px; font-size:13px; font-weight:600; color:var(--c)}
@@ -227,14 +231,19 @@ footer .wrap{display:flex; flex-wrap:wrap; gap:14px; align-items:center; justify
 </style>
 </head>
 <body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><defs>
+  <linearGradient id="g-one" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8B67FB"/><stop offset=".5" stop-color="#6D40F5"/><stop offset="1" stop-color="#572CE0"/></linearGradient>
+  <linearGradient id="g-deneme" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#66B5FF"/><stop offset=".5" stop-color="#0070F3"/><stop offset="1" stop-color="#0054BD"/></linearGradient>
+  <linearGradient id="g-kurs" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FEA183"/><stop offset=".5" stop-color="#F26A2E"/><stop offset="1" stop-color="#BC5524"/></linearGradient>
+  <linearGradient id="g-spor" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3ACB6F"/><stop offset=".5" stop-color="#19A64D"/><stop offset="1" stop-color="#158F42"/></linearGradient>
+  <linearGradient id="g-pdr" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F380BF"/><stop offset=".5" stop-color="#E8318A"/><stop offset="1" stop-color="#B42669"/></linearGradient>
+  <symbol id="isaret" viewBox="0 0 1000 1000"><path d="M600 250L879.96 87.44A20 20 0 0 1 910 104.74L910 717.93A20 20 0 0 1 899.31 735.62L559.31 914.57A20 20 0 0 1 530 896.87L530 301.98A20 20 0 0 0 519.43 284.35L129.43 75.74A20 20 0 0 0 100 93.38L100 708.13A20 20 0 0 0 110.42 725.69L370.85 867.73A40 40 0 0 0 430 832.62L430 371.61A20 20 0 0 0 419.92 354.24L249.92 257.1A20 20 0 0 0 220 274.46L220 643.33A20 20 0 0 0 230.16 660.74L335 720" fill="none" stroke="var(--isaret)" stroke-width="65" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+</defs></svg>
 
 <nav class="nav">
   <div class="nav-inner">
     <a class="wordmark" href="/" aria-label="MSG One ana sayfa">
-      <svg class="chevrons" viewBox="0 0 24 17" fill="none" aria-hidden="true">
-        <path d="M2 2l6 6.5L2 15" stroke="var(--arrow-back)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-        <path d="M11 2l6 6.5L11 15" stroke="var(--accent)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-      </svg>
+      <svg class="chevrons" viewBox="0 0 1000 1000" style="--isaret:url(#g-one)" aria-hidden="true"><use href="#isaret"/></svg>
       <span class="word"><span class="line">MSG</span><span class="line line-2">ONE</span></span>
     </a>
     <button type="button" class="theme-toggle" id="theme" aria-label="Temayı değiştir">
@@ -247,7 +256,7 @@ footer .wrap{display:flex; flex-wrap:wrap; gap:14px; align-items:center; justify
 <header class="hero">
   <p class="eyebrow">MSG ONE YAZILIM</p>
   <h1>Eğitimin her alanı için<br />tek bir yazılım ailesi.</h1>
-  <p class="sub">Deneme sınavından okul yönetimine, rehberlikten spor kulübüne — aynı hesap, aynı dil, aynı kalite.</p>
+  <p class="sub">Deneme sınavından kurs yönetimine, spor kulübünden rehberliğe — aynı dil, aynı kalite.</p>
 </header>
 
 <section class="vitrin" id="vitrin" aria-label="Yayında olan ürünler">
@@ -265,13 +274,25 @@ footer .wrap{display:flex; flex-wrap:wrap; gap:14px; align-items:center; justify
           </a>
         </div>
         <div class="gorsel" aria-hidden="true">
-          <svg viewBox="0 0 24 17" fill="none"><path d="M2 2l6 6.5L2 15" stroke="var(--arrow-back)" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M11 2l6 6.5L11 15" stroke="#1E7BF2" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <svg class="" viewBox="0 0 1000 1000" style="--isaret:url(#g-deneme)" aria-hidden="true"><use href="#isaret"/></svg>
         </div>
       </article>
 
-      <article class="slide" style="--c:#E8232A">
+      <article class="slide" style="--c:#F26A2E">
         <div>
-          <p class="rozet">Yeni</p>
+          <p class="rozet">Çok yakında</p>
+          <h3>MSG Kurs</h3>
+          <p>Kurs ve dershaneler için kayıt, taksit ve tahsilat, şube ve ders programı, yoklama, deneme karnesi ve WhatsApp ile veli iletişimi. Yönetim, öğretmen, öğrenci ve veli aynı sistemde.</p>
+          
+        </div>
+        <div class="gorsel" aria-hidden="true">
+          <svg class="" viewBox="0 0 1000 1000" style="--isaret:url(#g-kurs)" aria-hidden="true"><use href="#isaret"/></svg>
+        </div>
+      </article>
+
+      <article class="slide" style="--c:#19A64D">
+        <div>
+          <p class="rozet">Yayında</p>
           <h3>MSG Spor</h3>
           <p>Spor kulüpleri için antrenman programı, yoklama, aidat ve antrenör hakedişi. Kulüp yönetimi, antrenör, veli ve sporcu aynı bilgiyi kendi ekranından görür.</p>
           <a class="pill" href="https://msgspor.com" rel="noopener">
@@ -280,7 +301,22 @@ footer .wrap{display:flex; flex-wrap:wrap; gap:14px; align-items:center; justify
           </a>
         </div>
         <div class="gorsel" aria-hidden="true">
-          <svg viewBox="0 0 24 17" fill="none"><path d="M2 2l6 6.5L2 15" stroke="var(--arrow-back)" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M11 2l6 6.5L11 15" stroke="#E8232A" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <svg class="" viewBox="0 0 1000 1000" style="--isaret:url(#g-spor)" aria-hidden="true"><use href="#isaret"/></svg>
+        </div>
+      </article>
+
+      <article class="slide" style="--c:#E8318A">
+        <div>
+          <p class="rozet">Yayında</p>
+          <h3>MSG PDR</h3>
+          <p>Okul rehberlik servisleri için görüşme kayıtları, seans planı, yönlendirme, risk ve vaka takibi, resmî formlar. Rehber öğretmenin bütün işi tek yerde.</p>
+          <a class="pill" href="https://msgpdr.net" rel="noopener">
+            msgpdr.net
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"/></svg>
+          </a>
+        </div>
+        <div class="gorsel" aria-hidden="true">
+          <svg class="" viewBox="0 0 1000 1000" style="--isaret:url(#g-pdr)" aria-hidden="true"><use href="#isaret"/></svg>
         </div>
       </article>
 
@@ -292,60 +328,38 @@ footer .wrap{display:flex; flex-wrap:wrap; gap:14px; align-items:center; justify
 <section id="urunler">
   <div class="wrap">
     <p class="section-label">Ürünler</p>
-    <h2>Yedi ürün, tek çatı.</h2>
-    <p class="section-sub">Her ürün kendi alanında çalışır, hepsi aynı hesapla açılır. Yayında olanlara tıklayarak ürünün kendi sayfasına geçersiniz.</p>
+    <h2>Dört ürün, tek çatı.</h2>
+    <p class="section-sub">Her ürün kendi alanında çalışır. Yayında olanlara tıklayarak ürünün kendi sayfasına geçersiniz.</p>
 
     <div class="grid">
 
       <a class="card" style="--c:#1E7BF2" href="https://msgdeneme.com" rel="noopener">
-        <svg class="ico" viewBox="0 0 24 17" fill="none" aria-hidden="true"><path d="M2 2l6 6.5L2 15" stroke="var(--arrow-back)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path d="M11 2l6 6.5L11 15" stroke="#1E7BF2" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <svg class="ico" viewBox="0 0 1000 1000" style="--isaret:url(#g-deneme)" aria-hidden="true"><use href="#isaret"/></svg>
         <h3>MSG Deneme</h3>
         <p>LGS, TYT ve AYT deneme sınavı platformu. Dijital optik form, kazanım analizi, veli ve koç görünümü.</p>
         <span class="foot">msgdeneme.com →</span>
       </a>
 
-      <a class="card" style="--c:#E8232A" href="https://msgspor.com" rel="noopener">
-        <svg class="ico" viewBox="0 0 24 17" fill="none" aria-hidden="true"><path d="M2 2l6 6.5L2 15" stroke="var(--arrow-back)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path d="M11 2l6 6.5L11 15" stroke="#E8232A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <div class="card soon" style="--c:#F26A2E">
+        <svg class="ico" viewBox="0 0 1000 1000" style="--isaret:url(#g-kurs)" aria-hidden="true"><use href="#isaret"/></svg>
+        <h3>MSG Kurs</h3>
+        <p>Kurs ve dershane yönetimi: kayıt, taksit takibi, ders programı, yoklama, deneme karnesi ve veli iletişimi.</p>
+        <span class="foot">Çok yakında</span>
+      </div>
+
+      <a class="card" style="--c:#19A64D" href="https://msgspor.com" rel="noopener">
+        <svg class="ico" viewBox="0 0 1000 1000" style="--isaret:url(#g-spor)" aria-hidden="true"><use href="#isaret"/></svg>
         <h3>MSG Spor</h3>
         <p>Spor kulübü yönetimi: sporcu kaydı, antrenman yoklaması, aidat ve antrenör hak edişi.</p>
         <span class="foot">msgspor.com →</span>
       </a>
 
-      <div class="card soon" style="--c:#1FC77E">
-        <svg class="ico" viewBox="0 0 24 17" fill="none" aria-hidden="true"><path d="M2 2l6 6.5L2 15" stroke="var(--arrow-back)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path d="M11 2l6 6.5L11 15" stroke="#1FC77E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>
-        <h3>MSG Okul</h3>
-        <p>Okul yönetimi: kayıt, şube, ders programı, yoklama, muhasebe ve veli iletişimi.</p>
-        <span class="foot">Yakında</span>
-      </div>
-
-      <div class="card soon" style="--c:#F26A2E">
-        <svg class="ico" viewBox="0 0 24 17" fill="none" aria-hidden="true"><path d="M2 2l6 6.5L2 15" stroke="var(--arrow-back)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path d="M11 2l6 6.5L11 15" stroke="#F26A2E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>
-        <h3>MSG Kurs</h3>
-        <p>Kurs ve dershane yönetimi: kayıt, taksit takibi, sınıf yerleştirme, devamsızlık.</p>
-        <span class="foot">Yakında</span>
-      </div>
-
-      <div class="card soon" style="--c:#E8318A">
-        <svg class="ico" viewBox="0 0 24 17" fill="none" aria-hidden="true"><path d="M2 2l6 6.5L2 15" stroke="var(--arrow-back)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path d="M11 2l6 6.5L11 15" stroke="#E8318A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <a class="card" style="--c:#E8318A" href="https://msgpdr.net" rel="noopener">
+        <svg class="ico" viewBox="0 0 1000 1000" style="--isaret:url(#g-pdr)" aria-hidden="true"><use href="#isaret"/></svg>
         <h3>MSG PDR</h3>
-        <p>Rehberlik servisi: görüşme kayıtları, ORGM anketleri, resmî çizelgeler ve evrak akışı.</p>
-        <span class="foot">Yakında</span>
-      </div>
-
-      <div class="card soon" style="--c:#12C4D6">
-        <svg class="ico" viewBox="0 0 24 17" fill="none" aria-hidden="true"><path d="M2 2l6 6.5L2 15" stroke="var(--arrow-back)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path d="M11 2l6 6.5L11 15" stroke="#12C4D6" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>
-        <h3>MSG Evrak</h3>
-        <p>Kurumsal evrak yönetimi: gelen ve giden evrak, imza akışı, yıllık arşiv.</p>
-        <span class="foot">Yakında</span>
-      </div>
-
-      <div class="card soon" style="--c:#F7A81B">
-        <svg class="ico" viewBox="0 0 24 17" fill="none" aria-hidden="true"><path d="M2 2l6 6.5L2 15" stroke="var(--arrow-back)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path d="M11 2l6 6.5L11 15" stroke="#F7A81B" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>
-        <h3>MSG Sanat</h3>
-        <p>Sanat ve hobi kursları: grup, ders takvimi, aidat ve veli bilgilendirme.</p>
-        <span class="foot">Yakında</span>
-      </div>
-
+        <p>Rehberlik servisi: görüşme kayıtları, seans planı, resmî formlar ve evrak akışı.</p>
+        <span class="foot">msgpdr.net →</span>
+      </a>
 
     </div>
   </div>
@@ -370,10 +384,7 @@ footer .wrap{display:flex; flex-wrap:wrap; gap:14px; align-items:center; justify
 <footer>
   <div class="wrap">
     <a class="wordmark" href="/" aria-label="MSG One">
-      <svg class="chevrons" viewBox="0 0 24 17" fill="none" aria-hidden="true">
-        <path d="M2 2l6 6.5L2 15" stroke="var(--arrow-back)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-        <path d="M11 2l6 6.5L11 15" stroke="var(--accent)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-      </svg>
+      <svg class="chevrons" viewBox="0 0 1000 1000" style="--isaret:url(#g-one)" aria-hidden="true"><use href="#isaret"/></svg>
       <span class="word"><span class="line">MSG</span><span class="line line-2">ONE</span></span>
     </a>
     <span>© <span id="yil">2026</span> MSG One Yazılım Ticaret Limited Şirketi</span>
